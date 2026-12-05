@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # Unified MCP Server: Student Data & Job Listings Integration
 
 A single centralized **Model Context Protocol (MCP)** server that connects to two independent Node.js backend systems:
