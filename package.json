@@ -1,0 +1,25 @@
+{
+  "name": "unified-mcp-server",
+  "version": "1.0.0",
+  "description": "Unified MCP Server integrating Student Data API and Company Job Listings API",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node src/test/test-integration.js",
+    "test:stdio": "node src/test/test-stdio.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "student-api",
+    "job-portal-api",
+    "unified-server"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.25.3",
+    "zod": "^3.24.2"
+  }
+}
